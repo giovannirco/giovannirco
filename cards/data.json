@@ -9,7 +9,7 @@
       "updatedAt": "2026-12-09T11:23:55.469Z"
     },
     "collected_at": "2026-12-09T11:23:54.832584+00:00",
-    "stale": false
+    "stale": true
   },
   "nodes": {
     "data": {
@@ -92,7 +92,7 @@
       "updatedAt": "2026-12-09T11:23:59.674Z"
     },
     "collected_at": "2026-12-09T11:23:54.832584+00:00",
-    "stale": false
+    "stale": true
   },
   "proxmox": {
     "data": {
@@ -143,7 +143,7 @@
       "updatedAt": "2026-12-09T11:23:59.470Z"
     },
     "collected_at": "2026-12-09T11:23:54.832584+00:00",
-    "stale": false
+    "stale": true
   },
   "storage": {
     "data": {
@@ -155,7 +155,7 @@
       "newestBackup": "2026-12-09T07:59:55.197Z"
     },
     "collected_at": "2026-12-09T11:23:54.832584+00:00",
-    "stale": false
+    "stale": true
   },
   "network": {
     "data": {
@@ -166,7 +166,7 @@
       "updatedAt": "2026-12-09T11:23:59.566Z"
     },
     "collected_at": "2026-12-09T11:23:54.832584+00:00",
-    "stale": false
+    "stale": true
   },
   "unifi": {
     "data": {
@@ -186,7 +186,7 @@
       "updatedAt": "2026-12-09T11:22:47.000Z"
     },
     "collected_at": "2026-12-09T11:23:54.832584+00:00",
-    "stale": false
+    "stale": true
   },
   "gpu": {
     "data": {
@@ -340,13 +340,13 @@
       "end": 1796815439.0
     },
     "collected_at": "2026-12-09T11:23:54.832584+00:00",
-    "stale": false
+    "stale": true
   },
   "github": {
     "data": {
       "repos": {
         "platen": {
-          "stars": 8,
+          "stars": 9,
           "pushed_at": "2026-12-05T03:22:20Z",
           "language": "Go"
         },
@@ -376,7 +376,7 @@
           "language": "JavaScript"
         }
       },
-      "total": 20121,
+      "total": 20123,
       "weeks": [
         {
           "date": "2025-12-07",
@@ -588,11 +588,11 @@
         },
         {
           "date": "2026-12-06",
-          "count": 249
+          "count": 251
         }
       ]
     },
-    "collected_at": "2026-12-09T11:23:54.832584+00:00",
+    "collected_at": "2026-12-10T03:02:35.597161+00:00",
     "stale": false
   }
 }
