@@ -1,9 +1,9 @@
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/header-mobile-still.svg?v=5ee812c472ea">
-  <source media="(prefers-reduced-motion: reduce)" srcset="cards/header-still.svg?v=5ee812c472ea">
-  <source media="(max-width: 600px)" srcset="cards/header-mobile.svg?v=5ee812c472ea">
-  <img alt="Giovanni Coutinho, Staff Platform Engineer · Kubernetes, GitOps, observability" src="cards/header.svg?v=5ee812c472ea" width="840">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/header-mobile-still.svg?v=3d37d646241b">
+  <source media="(prefers-reduced-motion: reduce)" srcset="cards/header-still.svg?v=3d37d646241b">
+  <source media="(max-width: 600px)" srcset="cards/header-mobile.svg?v=3d37d646241b">
+  <img alt="Giovanni Coutinho, Staff Platform Engineer · Kubernetes, GitOps, observability" src="cards/header.svg?v=3d37d646241b" width="840">
 </picture>
 </p>
 
@@ -21,10 +21,10 @@ A self-hosted job-search desk that finds listings, tracks applications and helps
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/scout-mobile-still.svg?v=df1180cd815f">
-  <source media="(prefers-reduced-motion: reduce)" srcset="cards/scout-still.svg?v=df1180cd815f">
-  <source media="(max-width: 600px)" srcset="cards/scout-mobile.svg?v=df1180cd815f">
-  <img alt="Job Scout workflow: listings, role research, then drafts for your review." src="cards/scout.svg?v=df1180cd815f" width="840">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/scout-mobile-still.svg?v=c61b3dc5ef84">
+  <source media="(prefers-reduced-motion: reduce)" srcset="cards/scout-still.svg?v=c61b3dc5ef84">
+  <source media="(max-width: 600px)" srcset="cards/scout-mobile.svg?v=c61b3dc5ef84">
+  <img alt="Job Scout workflow: listings, role research, then drafts for your review." src="cards/scout.svg?v=c61b3dc5ef84" width="840">
 </picture>
 </p>
 
@@ -36,10 +36,10 @@ Print and scan from a browser, scripts or an AI assistant, including PDFs your p
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/platen-mobile-still.svg?v=a54d2eded500">
-  <source media="(prefers-reduced-motion: reduce)" srcset="cards/platen-still.svg?v=a54d2eded500">
-  <source media="(max-width: 600px)" srcset="cards/platen-mobile.svg?v=a54d2eded500">
-  <img alt="Platen workflow: PDF documents, print and scan, and filing in Paperless-ngx." src="cards/platen.svg?v=a54d2eded500" width="840">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/platen-mobile-still.svg?v=a773578919cf">
+  <source media="(prefers-reduced-motion: reduce)" srcset="cards/platen-still.svg?v=a773578919cf">
+  <source media="(max-width: 600px)" srcset="cards/platen-mobile.svg?v=a773578919cf">
+  <img alt="Platen workflow: PDF documents, print and scan, and filing in Paperless-ngx." src="cards/platen.svg?v=a773578919cf" width="840">
 </picture>
 </p>
 
@@ -51,10 +51,10 @@ Prometheus metrics for CLIProxyAPI traffic, token usage and provider quotas. It 
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/cpa-mobile-still.svg?v=f2e994666aee">
-  <source media="(prefers-reduced-motion: reduce)" srcset="cards/cpa-still.svg?v=f2e994666aee">
-  <source media="(max-width: 600px)" srcset="cards/cpa-mobile.svg?v=f2e994666aee">
-  <img alt="CPA Prometheus workflow: requests become metrics for a Grafana dashboard." src="cards/cpa.svg?v=f2e994666aee" width="840">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/cpa-mobile-still.svg?v=cf883c08ff7b">
+  <source media="(prefers-reduced-motion: reduce)" srcset="cards/cpa-still.svg?v=cf883c08ff7b">
+  <source media="(max-width: 600px)" srcset="cards/cpa-mobile.svg?v=cf883c08ff7b">
+  <img alt="CPA Prometheus workflow: requests become metrics for a Grafana dashboard." src="cards/cpa.svg?v=cf883c08ff7b" width="840">
 </picture>
 </p>
 
@@ -84,19 +84,19 @@ A small window into the homelab on an ESP32 desk display. A Rust hub collects da
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/activity-mobile-still.svg?v=713dcc91f39b">
-  <source media="(prefers-reduced-motion: reduce)" srcset="cards/activity-still.svg?v=713dcc91f39b">
-  <source media="(max-width: 600px)" srcset="cards/activity-mobile.svg?v=713dcc91f39b">
-  <img alt="20,775 GitHub contributions over the past year, grouped by week" src="cards/activity.svg?v=713dcc91f39b" width="840">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/activity-mobile-still.svg?v=199de615566c">
+  <source media="(prefers-reduced-motion: reduce)" srcset="cards/activity-still.svg?v=199de615566c">
+  <source media="(max-width: 600px)" srcset="cards/activity-mobile.svg?v=199de615566c">
+  <img alt="20,794 GitHub contributions over the past year, grouped by week" src="cards/activity.svg?v=199de615566c" width="840">
 </picture>
 </p>
 
-<sub>Weekly totals from GitHub's contribution calendar. Collected 2026-12-17 22:06 UTC.</sub>
+<sub>Weekly totals from GitHub's contribution calendar. Collected 2026-12-18 05:25 UTC.</sub>
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="cards/streak-mobile.svg?v=73bec1d8b8b1">
-  <img alt="GitHub Streak Stats. 23,734 total contributions (2017-12-15 - Present); current daily streak: 5 days (2026-12-13 - 2026-12-17); longest daily streak: 121 days (2026-07-21 - 2026-11-18). Collected 2026-12-17 22:06 UTC." src="cards/streak.svg?v=73bec1d8b8b1" width="840">
+  <source media="(max-width: 600px)" srcset="cards/streak-mobile.svg?v=5d61d180829d">
+  <img alt="GitHub Streak Stats. 23,753 total contributions (2017-12-15 - Present); current daily streak: 6 days (2026-12-13 - 2026-12-18); longest daily streak: 121 days (2026-07-21 - 2026-11-18). Collected 2026-12-18 05:25 UTC." src="cards/streak.svg?v=5d61d180829d" width="840">
 </picture>
 </p>
 
@@ -120,17 +120,17 @@ At home I run six Talos clusters on Proxmox with the same rules: GitOps for ever
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/fleet-mobile-still.svg?v=7d169864c697">
-  <source media="(prefers-reduced-motion: reduce)" srcset="cards/fleet-still.svg?v=7d169864c697">
-  <source media="(max-width: 600px)" srcset="cards/fleet-mobile.svg?v=7d169864c697">
-  <img alt="Homelab capacity and readiness. unknown clusters ready; unknown nodes ready; 280 pods; 60 Kubernetes vCPU; 100 namespaces. Cluster 01: ready. Cluster 02: unknown. Cluster 03: ready" src="cards/fleet.svg?v=7d169864c697" width="840">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/fleet-mobile-still.svg?v=c3276afde472">
+  <source media="(prefers-reduced-motion: reduce)" srcset="cards/fleet-still.svg?v=c3276afde472">
+  <source media="(max-width: 600px)" srcset="cards/fleet-mobile.svg?v=c3276afde472">
+  <img alt="Homelab capacity and readiness. unknown clusters ready; unknown nodes ready; 282 pods; 60 Kubernetes vCPU; 100 namespaces. Cluster 01: ready. Cluster 02: unknown. Cluster 03: ready" src="cards/fleet.svg?v=c3276afde472" width="840">
 </picture>
 </p>
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="cards/operations-mobile.svg?v=e3c1c432ad3b">
-  <img alt="Compute: unknown hosts up. Proxmox · virtual machines and containers; Network policy: 162/165 endpoints. Ingress or egress policy enforced; Backups: 33/33 recorded results OK. Latest result 2026-12-17 08:01 UTC; Network: 7/11 devices online. WAN latency 15 ms; GPU: 2 reporting · 48 GiB VRAM. Current readings and short history below" src="cards/operations.svg?v=e3c1c432ad3b" width="840">
+  <source media="(max-width: 600px)" srcset="cards/operations-mobile.svg?v=6141796f308e">
+  <img alt="Compute: unknown hosts up. Proxmox · virtual machines and containers; Network policy: 162/165 endpoints. Ingress or egress policy enforced; Backups: 33/33 recorded results OK. Latest result 2026-12-17 08:01 UTC; Network: 7/11 devices online. WAN latency 14 ms; GPU: 2 reporting · 48 GiB VRAM. Current readings and short history below" src="cards/operations.svg?v=6141796f308e" width="840">
 </picture>
 </p>
 
@@ -140,37 +140,37 @@ At home I run six Talos clusters on Proxmox with the same rules: GitOps for ever
 | Node | Ready | CPU | Memory | Pods |
 | :--- | :--- | ---: | ---: | ---: |
 | node-01 | yes | 25% | 78% | 63 |
-| node-02 | yes | 23% | 73% | 17 |
-| node-03 | yes | 11% | 55% | 64 |
-| node-04 | yes | 15% | 83% | 67 |
+| node-02 | yes | 25% | 73% | 17 |
+| node-03 | yes | 15% | 54% | 65 |
+| node-04 | yes | 13% | 83% | 67 |
 | node-05 | unknown | unknown | unknown | unknown |
 | node-06 | unknown | unknown | unknown | unknown |
-| node-07 | yes | 20% | 67% | 53 |
+| node-07 | yes | 19% | 69% | 53 |
 
-Sampled 2026-12-17 22:06 UTC
+Sampled 2026-12-18 05:25 UTC
 
 | Host | CPU | Memory | VMs up | Containers up |
 | :--- | ---: | ---: | ---: | ---: |
-| Compute-A | 10% | 91% | 2/3 | 2/2 |
-| Compute-B | 16% | 67% | 4/9 | 18/19 |
+| Compute-A | 11% | 91% | 2/3 | 2/2 |
+| Compute-B | 17% | 68% | 4/9 | 18/19 |
 | Compute-C | unknown | unknown | unknown | unknown |
 
-Sampled 2026-12-17 22:06 UTC
+Sampled 2026-12-18 05:25 UTC
 
-Cilium: 1,484 flows/s; 0.5 drops/s. Endpoint enforcement counts ingress, egress or both; it does not measure default-deny coverage.
+Cilium: 1,388 flows/s; 0.5 drops/s. Endpoint enforcement counts ingress, egress or both; it does not measure default-deny coverage.
 
-Sampled 2026-12-17 22:06 UTC
+Sampled 2026-12-18 05:25 UTC
 
-WAN: 0.33 MB/s down, 0.11 MB/s up. Wi-Fi access points: 3/5; switches: 3/5; gateways: 1/1 online.
+WAN: 0.83 MB/s down, 0.07 MB/s up. Wi-Fi access points: 3/5; switches: 3/5; gateways: 1/1 online.
 
-Sampled 2026-12-17 22:05 UTC
+Sampled 2026-12-18 05:24 UTC
 
 Disk checks: 4/4 passing. Backup results are the latest recorded job results, not proof that every guest is covered or restores work.
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="cards/hardware-mobile.svg?v=d97b42993886">
-  <img alt="GPU / SHORT HISTORY GPU-1 0% use · 49 °C · 10 W VRAM 0% of 24 GiB 14 min · 0–100% scale Sampled 2026-12-17 22:05 UTC GPU-2 0% use · 43 °C · 14 W VRAM 0% of 24 GiB 14 min · 0–100% scale Sampled 2026-12-17 22:05 UTC . Sampled 2026-12-17 22:05 UTC" src="cards/hardware.svg?v=d97b42993886" width="840">
+  <source media="(max-width: 600px)" srcset="cards/hardware-mobile.svg?v=0710e4223dd2">
+  <img alt="GPU / SHORT HISTORY GPU-1 0% use · 47 °C · 10 W VRAM 0% of 24 GiB 14 min · 0–100% scale Sampled 2026-12-18 05:24 UTC GPU-2 0% use · 40 °C · 14 W VRAM 0% of 24 GiB 14 min · 0–100% scale Sampled 2026-12-18 05:24 UTC . Sampled 2026-12-18 05:24 UTC" src="cards/hardware.svg?v=0710e4223dd2" width="840">
 </picture>
 </p>
 
@@ -181,13 +181,13 @@ Disk checks: 4/4 passing. Backup results are the latest recorded job results, no
 
 Readings come from the [orrery's public feeds](https://orrery.giovanni.dev.br/api/insight/lab). The cards refresh every six hours. Each date belongs to the source sample where available; storage has a collection time and a separate backup-event time. A failed refresh keeps the previous dated reading.
 
-- lab: Sampled 2026-12-17 22:06 UTC
-- nodes: Sampled 2026-12-17 22:06 UTC
-- proxmox: Sampled 2026-12-17 22:06 UTC
-- storage: Collected 2026-12-17 22:06 UTC
-- network: Sampled 2026-12-17 22:06 UTC
-- unifi: Sampled 2026-12-17 22:05 UTC
-- gpu: Sampled 2026-12-17 22:05 UTC
-- github: Collected 2026-12-17 22:06 UTC
+- lab: Sampled 2026-12-18 05:25 UTC
+- nodes: Sampled 2026-12-18 05:25 UTC
+- proxmox: Sampled 2026-12-18 05:25 UTC
+- storage: Collected 2026-12-18 05:25 UTC
+- network: Sampled 2026-12-18 05:25 UTC
+- unifi: Sampled 2026-12-18 05:24 UTC
+- gpu: Sampled 2026-12-18 05:24 UTC
+- github: Collected 2026-12-18 05:25 UTC
 
 </details>
