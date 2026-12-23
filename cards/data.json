@@ -9,7 +9,7 @@
       "updatedAt": "2026-12-23T13:50:23.055Z"
     },
     "collected_at": "2026-12-23T13:50:22.268929+00:00",
-    "stale": false
+    "stale": true
   },
   "nodes": {
     "data": {
@@ -155,7 +155,7 @@
       "updatedAt": "2026-12-23T13:50:23.138Z"
     },
     "collected_at": "2026-12-23T13:50:22.268929+00:00",
-    "stale": false
+    "stale": true
   },
   "proxmox": {
     "data": {
@@ -206,7 +206,7 @@
       "updatedAt": "2026-12-23T13:50:22.960Z"
     },
     "collected_at": "2026-12-23T13:50:22.268929+00:00",
-    "stale": false
+    "stale": true
   },
   "storage": {
     "data": {
@@ -218,7 +218,7 @@
       "newestBackup": "2026-12-23T08:10:55.749Z"
     },
     "collected_at": "2026-12-23T13:50:22.268929+00:00",
-    "stale": false
+    "stale": true
   },
   "network": {
     "data": {
@@ -229,7 +229,7 @@
       "updatedAt": "2026-12-23T13:50:23.136Z"
     },
     "collected_at": "2026-12-23T13:50:22.268929+00:00",
-    "stale": false
+    "stale": true
   },
   "unifi": {
     "data": {
@@ -249,7 +249,7 @@
       "updatedAt": "2026-12-23T13:50:00.000Z"
     },
     "collected_at": "2026-12-23T13:50:22.268929+00:00",
-    "stale": false
+    "stale": true
   },
   "gpu": {
     "data": {
@@ -403,13 +403,13 @@
       "end": 1798033823.0
     },
     "collected_at": "2026-12-23T13:50:22.268929+00:00",
-    "stale": false
+    "stale": true
   },
   "github": {
     "data": {
       "repos": {
         "platen": {
-          "stars": 58,
+          "stars": 59,
           "pushed_at": "2026-12-21T09:51:59Z",
           "language": "Go"
         },
@@ -439,7 +439,7 @@
           "language": "JavaScript"
         }
       },
-      "total": 21189,
+      "total": 21196,
       "weeks": [
         {
           "date": "2025-12-21",
@@ -651,11 +651,11 @@
         },
         {
           "date": "2026-12-20",
-          "count": 396
+          "count": 403
         }
       ]
     },
-    "collected_at": "2026-12-23T13:50:22.268929+00:00",
+    "collected_at": "2026-12-23T22:57:53.257397+00:00",
     "stale": false
   }
 }
