@@ -3,12 +3,12 @@
     "data": {
       "clusters": 6,
       "nodes": 13,
-      "pods": 524,
+      "pods": 526,
       "cores": 92,
       "namespaces": 162,
-      "updatedAt": "2026-12-24T22:56:21.811Z"
+      "updatedAt": "2026-12-25T06:01:16.242Z"
     },
-    "collected_at": "2026-12-24T22:56:20.990996+00:00",
+    "collected_at": "2026-12-25T06:01:15.244300+00:00",
     "stale": false
   },
   "nodes": {
@@ -38,8 +38,8 @@
           "cluster": "cluster-7248309b5e2a",
           "ready": true,
           "cores": 4,
-          "cpu": 0.3093,
-          "memoryUsed": 11278053376.0,
+          "cpu": 0.3519,
+          "memoryUsed": 11723493376.0,
           "memoryTotal": 14567485440.0,
           "pods": 63
         },
@@ -47,8 +47,8 @@
           "cluster": "cluster-44da68817722",
           "ready": true,
           "cores": 2,
-          "cpu": 0.4239,
-          "memoryUsed": 6078418944.0,
+          "cpu": 0.4158,
+          "memoryUsed": 5961621504.0,
           "memoryTotal": 8238977024.0,
           "pods": 48
         },
@@ -56,8 +56,8 @@
           "cluster": "cluster-5ea41fd6cce0",
           "ready": true,
           "cores": 6,
-          "cpu": 0.1573,
-          "memoryUsed": 9018601472.0,
+          "cpu": 0.1582,
+          "memoryUsed": 9047498752.0,
           "memoryTotal": 16680718336.0,
           "pods": 40
         },
@@ -65,8 +65,8 @@
           "cluster": "cluster-5ea41fd6cce0",
           "ready": true,
           "cores": 6,
-          "cpu": 0.1247,
-          "memoryUsed": 5307293696.0,
+          "cpu": 0.127,
+          "memoryUsed": 5622685696.0,
           "memoryTotal": 16680722432.0,
           "pods": 24
         },
@@ -74,8 +74,8 @@
           "cluster": "cluster-5ea41fd6cce0",
           "ready": true,
           "cores": 6,
-          "cpu": 0.1474,
-          "memoryUsed": 8259469312.0,
+          "cpu": 0.1484,
+          "memoryUsed": 8245297152.0,
           "memoryTotal": 16680726528.0,
           "pods": 41
         },
@@ -83,8 +83,8 @@
           "cluster": "cluster-08fc0bf645e3",
           "ready": true,
           "cores": 2,
-          "cpu": 0.3732,
-          "memoryUsed": 3088031744.0,
+          "cpu": 0.3218,
+          "memoryUsed": 3334012928.0,
           "memoryTotal": 6125051904.0,
           "pods": 16
         },
@@ -92,8 +92,8 @@
           "cluster": "cluster-08fc0bf645e3",
           "ready": true,
           "cores": 32,
-          "cpu": 0.0885,
-          "memoryUsed": 19167199232.0,
+          "cpu": 0.0966,
+          "memoryUsed": 19610972160.0,
           "memoryTotal": 33460797440.0,
           "pods": 66
         },
@@ -101,8 +101,8 @@
           "cluster": "cluster-08fc0bf645e3",
           "ready": true,
           "cores": 8,
-          "cpu": 0.1931,
-          "memoryUsed": 11371855872.0,
+          "cpu": 0.1547,
+          "memoryUsed": 11179409408.0,
           "memoryTotal": 14565122048.0,
           "pods": 64
         },
@@ -110,8 +110,8 @@
           "cluster": "cluster-08fc0bf645e3",
           "ready": true,
           "cores": 4,
-          "cpu": 0.1294,
-          "memoryUsed": 5466275840.0,
+          "cpu": 0.1321,
+          "memoryUsed": 5700489216.0,
           "memoryTotal": 8237301760.0,
           "pods": 19
         },
@@ -119,8 +119,8 @@
           "cluster": "cluster-08fc0bf645e3",
           "ready": true,
           "cores": 6,
-          "cpu": 0.0269,
-          "memoryUsed": 1433350144.0,
+          "cpu": 0.0285,
+          "memoryUsed": 1438937088.0,
           "memoryTotal": 10338942976.0,
           "pods": 7
         },
@@ -128,17 +128,17 @@
           "cluster": "cluster-08fc0bf645e3",
           "ready": true,
           "cores": 8,
-          "cpu": 0.0411,
-          "memoryUsed": 2274267136.0,
+          "cpu": 0.0527,
+          "memoryUsed": 2347417600.0,
           "memoryTotal": 16680140800.0,
-          "pods": 18
+          "pods": 19
         },
         {
           "cluster": "cluster-58ee00072efb",
           "ready": true,
           "cores": 4,
-          "cpu": 0.2346,
-          "memoryUsed": 9258119168.0,
+          "cpu": 0.2184,
+          "memoryUsed": 9020116992.0,
           "memoryTotal": 12453556224.0,
           "pods": 53
         },
@@ -146,15 +146,15 @@
           "cluster": "cluster-115a0fefde95",
           "ready": true,
           "cores": 4,
-          "cpu": 0.2768,
-          "memoryUsed": 11097526272.0,
+          "cpu": 0.2938,
+          "memoryUsed": 11353563136.0,
           "memoryTotal": 16681414656.0,
           "pods": 65
         }
       ],
-      "updatedAt": "2026-12-24T22:56:21.852Z"
+      "updatedAt": "2026-12-25T06:01:16.301Z"
     },
-    "collected_at": "2026-12-24T22:56:20.990996+00:00",
+    "collected_at": "2026-12-25T06:01:15.244300+00:00",
     "stale": false
   },
   "proxmox": {
@@ -163,49 +163,49 @@
         {
           "reporting": true,
           "up": true,
-          "cpu": 0.1468,
+          "cpu": 0.132,
           "cores": 20,
-          "memoryUsed": 30707597312.0,
+          "memoryUsed": 30753652736.0,
           "memoryTotal": 33401532416.0,
-          "uptimeSeconds": 355501.0,
+          "uptimeSeconds": 380972.0,
           "vmsTotal": 3,
           "vmsRunning": 2,
           "containersTotal": 2,
           "containersRunning": 2,
-          "updatedAt": "2026-12-24T22:55:22.675Z"
+          "updatedAt": "2026-12-25T05:59:57.618Z"
         },
         {
           "reporting": true,
           "up": true,
-          "cpu": 0.0685,
+          "cpu": 0.0824,
           "cores": 12,
-          "memoryUsed": 27723403264.0,
+          "memoryUsed": 27689422848.0,
           "memoryTotal": 49880838144.0,
-          "uptimeSeconds": 355332.0,
+          "uptimeSeconds": 380843.0,
           "vmsTotal": 9,
           "vmsRunning": 3,
           "containersTotal": 19,
           "containersRunning": 16,
-          "updatedAt": "2026-12-24T22:55:35.681Z"
+          "updatedAt": "2026-12-25T06:00:45.695Z"
         },
         {
           "reporting": true,
           "up": true,
-          "cpu": 0.3735,
+          "cpu": 0.3609,
           "cores": 28,
-          "memoryUsed": 118228951040.0,
+          "memoryUsed": 117575540736.0,
           "memoryTotal": 134895579136.0,
-          "uptimeSeconds": 387856.0,
+          "uptimeSeconds": 413315.0,
           "vmsTotal": 18,
           "vmsRunning": 10,
           "containersTotal": 13,
           "containersRunning": 2,
-          "updatedAt": "2026-12-24T22:56:07.972Z"
+          "updatedAt": "2026-12-25T06:00:27.998Z"
         }
       ],
-      "updatedAt": "2026-12-24T22:56:21.754Z"
+      "updatedAt": "2026-12-25T06:01:16.244Z"
     },
-    "collected_at": "2026-12-24T22:56:20.990996+00:00",
+    "collected_at": "2026-12-25T06:01:15.244300+00:00",
     "stale": false
   },
   "storage": {
@@ -215,20 +215,20 @@
       "guests": 64,
       "backupRuns": 38,
       "backupPassed": 38,
-      "newestBackup": "2026-12-24T08:09:51.544Z"
+      "newestBackup": "2026-12-25T05:52:44.699Z"
     },
-    "collected_at": "2026-12-24T22:56:20.990996+00:00",
+    "collected_at": "2026-12-25T06:01:15.244300+00:00",
     "stale": false
   },
   "network": {
     "data": {
-      "flowsPerSecond": 2053.5,
-      "dropsPerSecond": 0.4,
+      "flowsPerSecond": 1973.6,
+      "dropsPerSecond": 0.3,
       "enforcedEndpoints": 293,
       "endpoints": 299,
-      "updatedAt": "2026-12-24T22:56:21.755Z"
+      "updatedAt": "2026-12-25T06:01:16.339Z"
     },
-    "collected_at": "2026-12-24T22:56:20.990996+00:00",
+    "collected_at": "2026-12-25T06:01:15.244300+00:00",
     "stale": false
   },
   "unifi": {
@@ -243,12 +243,12 @@
       "gateways": 1,
       "gatewaysOnline": 1,
       "internetUp": true,
-      "latencyMs": 21.0,
-      "downloadBytes": 437119.0,
-      "uploadBytes": 7388506.0,
-      "updatedAt": "2026-12-24T22:55:09.000Z"
+      "latencyMs": 19.0,
+      "downloadBytes": 723748.0,
+      "uploadBytes": 12160840.0,
+      "updatedAt": "2026-12-25T06:00:25.000Z"
     },
-    "collected_at": "2026-12-24T22:56:20.990996+00:00",
+    "collected_at": "2026-12-25T06:01:15.244300+00:00",
     "stale": false
   },
   "gpu": {
@@ -259,69 +259,69 @@
           "usage": 0.0,
           "memoryUsed": 1048576.0,
           "memoryTotal": 25769803776.0,
-          "temperature": 55.0,
-          "power": 11.4,
+          "temperature": 49.0,
+          "power": 10.04,
           "powerLimit": 200.0,
-          "updatedAt": "2026-12-24T22:55:35.388Z",
+          "updatedAt": "2026-12-25T06:00:35.388Z",
           "history": [
             [
-              1798152141.0,
+              1798177636.0,
               0.0
             ],
             [
-              1798152201.0,
+              1798177696.0,
               0.0
             ],
             [
-              1798152261.0,
+              1798177756.0,
               0.0
             ],
             [
-              1798152321.0,
+              1798177816.0,
               0.0
             ],
             [
-              1798152381.0,
+              1798177876.0,
               0.0
             ],
             [
-              1798152441.0,
+              1798177936.0,
               0.0
             ],
             [
-              1798152501.0,
+              1798177996.0,
               0.0
             ],
             [
-              1798152561.0,
+              1798178056.0,
               0.0
             ],
             [
-              1798152621.0,
+              1798178116.0,
               0.0
             ],
             [
-              1798152681.0,
+              1798178176.0,
               0.0
             ],
             [
-              1798152741.0,
+              1798178236.0,
               0.0
             ],
             [
-              1798152801.0,
+              1798178296.0,
               0.0
             ],
             [
-              1798152861.0,
+              1798178356.0,
               0.0
             ],
             [
-              1798152921.0,
+              1798178416.0,
               0.0
             ],
             [
-              1798152981.0,
+              1798178476.0,
               0.0
             ]
           ]
@@ -331,78 +331,78 @@
           "usage": 0.0,
           "memoryUsed": 1048576.0,
           "memoryTotal": 25769803776.0,
-          "temperature": 49.0,
-          "power": 14.49,
+          "temperature": 42.0,
+          "power": 14.28,
           "powerLimit": 250.0,
-          "updatedAt": "2026-12-24T22:55:35.388Z",
+          "updatedAt": "2026-12-25T06:00:35.388Z",
           "history": [
             [
-              1798152141.0,
+              1798177636.0,
               0.0
             ],
             [
-              1798152201.0,
+              1798177696.0,
               0.0
             ],
             [
-              1798152261.0,
+              1798177756.0,
               0.0
             ],
             [
-              1798152321.0,
+              1798177816.0,
               0.0
             ],
             [
-              1798152381.0,
+              1798177876.0,
               0.0
             ],
             [
-              1798152441.0,
+              1798177936.0,
               0.0
             ],
             [
-              1798152501.0,
+              1798177996.0,
               0.0
             ],
             [
-              1798152561.0,
+              1798178056.0,
               0.0
             ],
             [
-              1798152621.0,
+              1798178116.0,
               0.0
             ],
             [
-              1798152681.0,
+              1798178176.0,
               0.0
             ],
             [
-              1798152741.0,
+              1798178236.0,
               0.0
             ],
             [
-              1798152801.0,
+              1798178296.0,
               0.0
             ],
             [
-              1798152861.0,
+              1798178356.0,
               0.0
             ],
             [
-              1798152921.0,
+              1798178416.0,
               0.0
             ],
             [
-              1798152981.0,
+              1798178476.0,
               0.0
             ]
           ]
         }
       ],
-      "start": 1798152081.0,
-      "end": 1798152981.0
+      "start": 1798177576.0,
+      "end": 1798178476.0
     },
-    "collected_at": "2026-12-24T22:56:20.990996+00:00",
+    "collected_at": "2026-12-25T06:01:15.244300+00:00",
     "stale": false
   },
   "github": {
@@ -655,7 +655,7 @@
         }
       ]
     },
-    "collected_at": "2026-12-24T22:56:20.990996+00:00",
+    "collected_at": "2026-12-25T06:01:15.244300+00:00",
     "stale": false
   }
 }
