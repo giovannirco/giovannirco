@@ -9,7 +9,7 @@
       "updatedAt": "2026-12-25T06:01:16.242Z"
     },
     "collected_at": "2026-12-25T06:01:15.244300+00:00",
-    "stale": false
+    "stale": true
   },
   "nodes": {
     "data": {
@@ -155,7 +155,7 @@
       "updatedAt": "2026-12-25T06:01:16.301Z"
     },
     "collected_at": "2026-12-25T06:01:15.244300+00:00",
-    "stale": false
+    "stale": true
   },
   "proxmox": {
     "data": {
@@ -206,7 +206,7 @@
       "updatedAt": "2026-12-25T06:01:16.244Z"
     },
     "collected_at": "2026-12-25T06:01:15.244300+00:00",
-    "stale": false
+    "stale": true
   },
   "storage": {
     "data": {
@@ -218,7 +218,7 @@
       "newestBackup": "2026-12-25T05:52:44.699Z"
     },
     "collected_at": "2026-12-25T06:01:15.244300+00:00",
-    "stale": false
+    "stale": true
   },
   "network": {
     "data": {
@@ -229,7 +229,7 @@
       "updatedAt": "2026-12-25T06:01:16.339Z"
     },
     "collected_at": "2026-12-25T06:01:15.244300+00:00",
-    "stale": false
+    "stale": true
   },
   "unifi": {
     "data": {
@@ -249,7 +249,7 @@
       "updatedAt": "2026-12-25T06:00:25.000Z"
     },
     "collected_at": "2026-12-25T06:01:15.244300+00:00",
-    "stale": false
+    "stale": true
   },
   "gpu": {
     "data": {
@@ -403,7 +403,7 @@
       "end": 1798178476.0
     },
     "collected_at": "2026-12-25T06:01:15.244300+00:00",
-    "stale": false
+    "stale": true
   },
   "github": {
     "data": {
@@ -655,7 +655,7 @@
         }
       ]
     },
-    "collected_at": "2026-12-25T06:01:15.244300+00:00",
+    "collected_at": "2026-12-25T13:48:13.647947+00:00",
     "stale": false
   }
 }
