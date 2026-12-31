@@ -1,9 +1,9 @@
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/header-mobile-still.svg?v=3a10ff3e0043">
-  <source media="(prefers-reduced-motion: reduce)" srcset="cards/header-still.svg?v=3a10ff3e0043">
-  <source media="(max-width: 600px)" srcset="cards/header-mobile.svg?v=3a10ff3e0043">
-  <img alt="Giovanni Coutinho, Staff Platform Engineer · Kubernetes, GitOps, observability" src="cards/header.svg?v=3a10ff3e0043" width="840">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/header-mobile-still.svg?v=28e1c81243a8">
+  <source media="(prefers-reduced-motion: reduce)" srcset="cards/header-still.svg?v=28e1c81243a8">
+  <source media="(max-width: 600px)" srcset="cards/header-mobile.svg?v=28e1c81243a8">
+  <img alt="Giovanni Coutinho, Staff Platform Engineer · Kubernetes, GitOps, observability" src="cards/header.svg?v=28e1c81243a8" width="840">
 </picture>
 </p>
 
@@ -21,10 +21,10 @@ A self-hosted job-search desk that finds listings, tracks applications and helps
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/scout-mobile-still.svg?v=af1fd805f4c5">
-  <source media="(prefers-reduced-motion: reduce)" srcset="cards/scout-still.svg?v=af1fd805f4c5">
-  <source media="(max-width: 600px)" srcset="cards/scout-mobile.svg?v=af1fd805f4c5">
-  <img alt="Job Scout workflow: listings, role research, then drafts for your review." src="cards/scout.svg?v=af1fd805f4c5" width="840">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/scout-mobile-still.svg?v=727eecdd14d2">
+  <source media="(prefers-reduced-motion: reduce)" srcset="cards/scout-still.svg?v=727eecdd14d2">
+  <source media="(max-width: 600px)" srcset="cards/scout-mobile.svg?v=727eecdd14d2">
+  <img alt="Job Scout workflow: listings, role research, then drafts for your review." src="cards/scout.svg?v=727eecdd14d2" width="840">
 </picture>
 </p>
 
@@ -32,14 +32,14 @@ A self-hosted job-search desk that finds listings, tracks applications and helps
 
 Print and scan from a browser, scripts or an AI assistant, including PDFs your printer refuses to accept. One Go binary speaks the device protocols, renders PDFs and files scans in Paperless-ngx.
 
-<sub>Go · updated 2026-12-28 · 63 stars</sub>
+<sub>Go · updated 2026-12-28 · 64 stars</sub>
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/platen-mobile-still.svg?v=126df9cc054e">
-  <source media="(prefers-reduced-motion: reduce)" srcset="cards/platen-still.svg?v=126df9cc054e">
-  <source media="(max-width: 600px)" srcset="cards/platen-mobile.svg?v=126df9cc054e">
-  <img alt="Platen workflow: PDF documents, print and scan, and filing in Paperless-ngx." src="cards/platen.svg?v=126df9cc054e" width="840">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/platen-mobile-still.svg?v=32f97b422f23">
+  <source media="(prefers-reduced-motion: reduce)" srcset="cards/platen-still.svg?v=32f97b422f23">
+  <source media="(max-width: 600px)" srcset="cards/platen-mobile.svg?v=32f97b422f23">
+  <img alt="Platen workflow: PDF documents, print and scan, and filing in Paperless-ngx." src="cards/platen.svg?v=32f97b422f23" width="840">
 </picture>
 </p>
 
@@ -51,10 +51,10 @@ Prometheus metrics for CLIProxyAPI traffic, token usage and provider quotas. It 
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/cpa-mobile-still.svg?v=844ee2cd4053">
-  <source media="(prefers-reduced-motion: reduce)" srcset="cards/cpa-still.svg?v=844ee2cd4053">
-  <source media="(max-width: 600px)" srcset="cards/cpa-mobile.svg?v=844ee2cd4053">
-  <img alt="CPA Prometheus workflow: requests become metrics for a Grafana dashboard." src="cards/cpa.svg?v=844ee2cd4053" width="840">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/cpa-mobile-still.svg?v=f565c870b800">
+  <source media="(prefers-reduced-motion: reduce)" srcset="cards/cpa-still.svg?v=f565c870b800">
+  <source media="(max-width: 600px)" srcset="cards/cpa-mobile.svg?v=f565c870b800">
+  <img alt="CPA Prometheus workflow: requests become metrics for a Grafana dashboard." src="cards/cpa.svg?v=f565c870b800" width="840">
 </picture>
 </p>
 
@@ -84,19 +84,19 @@ A small window into the homelab on an ESP32 desk display. A Rust hub collects da
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/activity-mobile-still.svg?v=e403b955a8f1">
-  <source media="(prefers-reduced-motion: reduce)" srcset="cards/activity-still.svg?v=e403b955a8f1">
-  <source media="(max-width: 600px)" srcset="cards/activity-mobile.svg?v=e403b955a8f1">
-  <img alt="21,756 GitHub contributions over the past year, grouped by week" src="cards/activity.svg?v=e403b955a8f1" width="840">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/activity-mobile-still.svg?v=1aae6af821d7">
+  <source media="(prefers-reduced-motion: reduce)" srcset="cards/activity-still.svg?v=1aae6af821d7">
+  <source media="(max-width: 600px)" srcset="cards/activity-mobile.svg?v=1aae6af821d7">
+  <img alt="21,772 GitHub contributions over the past year, grouped by week" src="cards/activity.svg?v=1aae6af821d7" width="840">
 </picture>
 </p>
 
-<sub>Weekly totals from GitHub's contribution calendar. Collected 2026-12-30 23:44 UTC.</sub>
+<sub>Weekly totals from GitHub's contribution calendar. Collected 2026-12-31 06:23 UTC.</sub>
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="cards/streak-mobile.svg?v=b903036aea77">
-  <img alt="GitHub Streak Stats. 25,261 total contributions (2017-12-15 - Present); current daily streak: 18 days (2026-12-13 - 2026-12-30); longest daily streak: 121 days (2026-07-21 - 2026-11-18). Collected 2026-12-30 23:44 UTC." src="cards/streak.svg?v=b903036aea77" width="840">
+  <source media="(max-width: 600px)" srcset="cards/streak-mobile.svg?v=07601802e691">
+  <img alt="GitHub Streak Stats. 25,277 total contributions (2017-12-15 - Present); current daily streak: 19 days (2026-12-13 - 2026-12-31); longest daily streak: 121 days (2026-07-21 - 2026-11-18). Collected 2026-12-31 06:23 UTC." src="cards/streak.svg?v=07601802e691" width="840">
 </picture>
 </p>
 
@@ -120,17 +120,17 @@ At home I run six Talos clusters on Proxmox with the same rules: GitOps for ever
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/fleet-mobile-still.svg?v=58f4b025b4c9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="cards/fleet-still.svg?v=58f4b025b4c9">
-  <source media="(max-width: 600px)" srcset="cards/fleet-mobile.svg?v=58f4b025b4c9">
-  <img alt="Homelab capacity and readiness. 6/6 clusters ready; 13/13 nodes ready; 529 pods; 92 Kubernetes vCPU; 164 namespaces. Cluster 01: ready. Cluster 02: ready. Cluster 03: ready. Cluster 04: ready. Cluster 05: ready. Cluster 06: ready" src="cards/fleet.svg?v=58f4b025b4c9" width="840">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="cards/fleet-mobile-still.svg?v=3fbfb261f50e">
+  <source media="(prefers-reduced-motion: reduce)" srcset="cards/fleet-still.svg?v=3fbfb261f50e">
+  <source media="(max-width: 600px)" srcset="cards/fleet-mobile.svg?v=3fbfb261f50e">
+  <img alt="Homelab capacity and readiness. 6/6 clusters ready; 13/13 nodes ready; 529 pods; 92 Kubernetes vCPU; 164 namespaces. Cluster 01: ready. Cluster 02: ready. Cluster 03: ready. Cluster 04: ready. Cluster 05: ready. Cluster 06: ready" src="cards/fleet.svg?v=3fbfb261f50e" width="840">
 </picture>
 </p>
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="cards/operations-mobile.svg?v=7004b29c4df5">
-  <img alt="Compute: 3/3 hosts up. Proxmox · virtual machines and containers; Network policy: 284/290 endpoints. Ingress or egress policy enforced; Backups: 38/38 recorded results OK. Latest result 2026-12-30 05:48 UTC; Network: 8/12 devices online. WAN latency 15 ms; GPU: 2 reporting · 48 GiB VRAM. Current readings and short history below" src="cards/operations.svg?v=7004b29c4df5" width="840">
+  <source media="(max-width: 600px)" srcset="cards/operations-mobile.svg?v=f8c88ee41416">
+  <img alt="Compute: 3/3 hosts up. Proxmox · virtual machines and containers; Network policy: 284/290 endpoints. Ingress or egress policy enforced; Backups: 38/38 recorded results OK. Latest result 2026-12-30 05:48 UTC; Network: 8/12 devices online. WAN latency 15 ms; GPU: 2 reporting · 48 GiB VRAM. Current readings and short history below" src="cards/operations.svg?v=f8c88ee41416" width="840">
 </picture>
 </p>
 
@@ -175,8 +175,8 @@ Disk checks: 6/6 passing. Backup results are the latest recorded job results, no
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="cards/hardware-mobile.svg?v=99f8550e402f">
-  <img alt="GPU / SHORT HISTORY GPU-1 0% use · 49 °C · 9 W VRAM 0% of 24 GiB 14 min · 0–100% scale Sampled 2026-12-30 06:28 UTC GPU-2 0% use · 41 °C · 14 W VRAM 0% of 24 GiB 14 min · 0–100% scale Sampled 2026-12-30 06:28 UTC . Sampled 2026-12-30 06:28 UTC · not refreshed" src="cards/hardware.svg?v=99f8550e402f" width="840">
+  <source media="(max-width: 600px)" srcset="cards/hardware-mobile.svg?v=5c43fb711d77">
+  <img alt="GPU / SHORT HISTORY GPU-1 0% use · 49 °C · 9 W VRAM 0% of 24 GiB 14 min · 0–100% scale Sampled 2026-12-30 06:28 UTC GPU-2 0% use · 41 °C · 14 W VRAM 0% of 24 GiB 14 min · 0–100% scale Sampled 2026-12-30 06:28 UTC . Sampled 2026-12-30 06:28 UTC · not refreshed" src="cards/hardware.svg?v=5c43fb711d77" width="840">
 </picture>
 </p>
 
@@ -194,6 +194,6 @@ Readings come from the [orrery's public feeds](https://orrery.giovanni.dev.br/ap
 - network: Sampled 2026-12-30 06:29 UTC · not refreshed
 - unifi: Sampled 2026-12-30 06:29 UTC · not refreshed
 - gpu: Sampled 2026-12-30 06:28 UTC · not refreshed
-- github: Collected 2026-12-30 23:44 UTC
+- github: Collected 2026-12-31 06:23 UTC
 
 </details>
